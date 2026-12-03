@@ -5,12 +5,12 @@
 
 Name:		zynaddsubfx
 Version:	3.0.6
-Release:	1
+Release:	2
 Summary:	Real-time MIDI software synthesizer
 Source0:	https://sourceforge.net/projects/zynaddsubfx/files/zynaddsubfx/%{version}/zynaddsubfx-%{version}.tar.bz2
 License:	GPLv2+
 Group:		Sound
-URL:		https://sourceforge.net/projects/zynaddsubfx
+URL:		https://sourceforge.net/projects/zynaddsubfx/
 BuildRequires:	libalsa-devel
 BuildRequires:	fltk-devel
 BuildRequires:	fftw3-devel
