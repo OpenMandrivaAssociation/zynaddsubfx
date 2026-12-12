@@ -24,6 +24,7 @@ BuildRequires:	ladspa-devel
 BuildRequires:	pkgconfig(liblo)
 BuildRequires:	doxygen
 BuildRequires:	pkgconfig(bash-completion)
+BuildRequires:	make
 
 %description
 A real-time software synthesizer for Linux with many features,
