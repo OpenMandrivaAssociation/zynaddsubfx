@@ -29,6 +29,8 @@ BuildRequires:	fftw3-devel
 BuildRequires:	cmake
 BuildRequires:	pkgconfig(jack)
 BuildRequires:	pkgconfig(mxml4)
+# libmxml4.so is a symlink. The devel package does not require the shared library.
+BuildRequires:	%mklibname mxml 2
 BuildRequires:	dssi-devel
 BuildRequires:	pkgconfig(cairo)
 BuildRequires:	pkgconfig(xpm)
