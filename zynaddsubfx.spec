@@ -73,6 +73,7 @@ chmod 644 *.txt
 %files
 %doc AUTHORS.txt COPYING README.adoc
 %{_bindir}/zynaddsubfx
+%{_bindir}/zynaddsubfx-ext-gui
 %{_datadir}/%{name}/examples/
 %{_datadir}/%{name}/banks
 %{_libdir}/lv2/Zyn*
