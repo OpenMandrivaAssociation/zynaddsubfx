@@ -22,6 +22,9 @@ BuildRequires:	fltk-devel
 BuildRequires:	fltk-fluid
 # fltk-config links the absolute libjpeg.so path. That symlink is in the devel package.
 BuildRequires:	pkgconfig(libjpeg)
+# fltk-config also links xkbcommon and dbus. fltk-devel does not require them.
+BuildRequires:	pkgconfig(xkbcommon)
+BuildRequires:	pkgconfig(dbus-1)
 BuildRequires:	fftw3-devel
 BuildRequires:	cmake
 BuildRequires:	pkgconfig(jack)
