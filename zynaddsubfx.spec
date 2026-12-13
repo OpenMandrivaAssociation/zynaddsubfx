@@ -20,6 +20,8 @@ URL:		https://sourceforge.net/projects/zynaddsubfx/
 BuildRequires:	libalsa-devel
 BuildRequires:	fltk-devel
 BuildRequires:	fltk-fluid
+# fltk-config links the absolute libjpeg.so path. That symlink is in the devel package.
+BuildRequires:	pkgconfig(libjpeg)
 BuildRequires:	fftw3-devel
 BuildRequires:	cmake
 BuildRequires:	pkgconfig(jack)
