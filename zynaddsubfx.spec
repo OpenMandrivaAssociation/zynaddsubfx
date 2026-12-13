@@ -10,6 +10,10 @@ Summary:	Real-time MIDI software synthesizer
 Source0:	https://sourceforge.net/projects/zynaddsubfx/files/zynaddsubfx/%{version}/zynaddsubfx-%{version}.tar.bz2
 # mxml 4 installs mxml4.pc and changed the load/save API. Upstream supports both.
 Patch0:		zynaddsubfx-3.0.6-mxml4.patch
+# Clang no longer sees uint8_t through an indirect include.
+Patch1:		zynaddsubfx-3.0.6-stdint.patch
+# FLTK 1.4 declares fl_open_display() in FL/platform.H.
+Patch2:		zynaddsubfx-3.0.6-fltk14.patch
 License:	GPLv2+
 Group:		Sound
 URL:		https://sourceforge.net/projects/zynaddsubfx/
@@ -22,6 +26,7 @@ BuildRequires:	pkgconfig(jack)
 BuildRequires:	pkgconfig(mxml4)
 BuildRequires:	dssi-devel
 BuildRequires:	pkgconfig(cairo)
+BuildRequires:	pkgconfig(xpm)
 BuildRequires:	pkgconfig(pixman-1)
 BuildRequires:	ladspa-devel
 BuildRequires:	pkgconfig(liblo)

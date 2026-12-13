@@ -1,0 +1,14 @@
+--- a/src/UI/MasterUI.fl	2026-12-13 01:38:25.839457186 +0100
++++ b/src/UI/MasterUI.fl	2026-12-13 01:38:25.851830120 +0100
+@@ -22,6 +22,11 @@
+ \#endif} {private local
+ } 
+ 
++decl {\#if !defined(PLUGINVERSION) && defined(FLTK_GUI)
++\#include <FL/platform.H>
++\#endif} {public local
++} 
++
+ decl {\#include "WidgetPDial.h"} {public local
+ } 
+ 
